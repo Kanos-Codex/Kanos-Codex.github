@@ -36,3 +36,15 @@ focus:     code, ideas, craft
 </div>
 
 </div>
+<div align="center">
+
+```text
+                                                      p$W$$$$$$$$$$W$$$$$$WW\%' -WW$$$$W$$$$$$$$$$$$$$W$M= ,MWW$$$$WW$$$$$$$$$$$$$$W$$i
+                                                   ,M$W$$$$$$WW$$$$$$$$$$$$W$WW@*
+                                                  '&$W$$$$$$$$WWW$$$$$$$$$$W$WWhq~
+                                                 ,8$W$$$$$$$$$W@M@W$$$$$$$$$$W$8*p-` :&$W$W$$$$W$$$WWMM@W$WWW$$$$$$W$qo*,' ;MWW$WWW$WWWWW$MWW&M@W$W@$$$$$$$WMak',' =&WW$$WW@$$WW$$W@M$@&MWWWWW$$$$$W$hc8:`,, ?MWW$$$W$WMMW@#@$W&@$&&W$$$@W$$$$W$%`~c~,',.
+                                            h$W$$$$$$W$8cM$ai&$W&&$&M$$$WM$W$WWM?;-,;==,,.
+                                          `a$MM$$$$$W@$a ,&M.,%$M=\%@MW$$W&WWW$@?',--,,:,',`
+                                         '&$WW&MW$$$WMWo,:h$pip$Mp%$WWW$WM$%W@i''',,,,,,,,,`
+                                        `aqM$WWMMWWW$M8i+od%p-~#p';#$WW$@@d:pk',''',,,,,,,',.
+                                         ~h;d$hq$@WW#&, .`;?+~+?o=:;a
