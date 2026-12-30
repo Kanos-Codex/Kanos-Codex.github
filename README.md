@@ -1,27 +1,32 @@
+<img align="right" src="https://github.com/Kanos-Codex.png" width="200" alt="Kanos-Codex" />
+
+<a href="https://github.com/Kanos-Codex">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&letterSpacing=3px&duration=2500&pause=1500&color=7D8590&vCenter=true&width=360&height=42&lines=KANOS-CODEX;SILENCE+OVER+NOISE." alt="Kanos-Codex" />
+</a>
+
+```yaml
+handle:    Kanos-Codex
+aesthetic: ink & paper
+status:    building quietly
+focus:     code, ideas, craft
+```
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Kanos-Codex&label=VIEWS&color=000000&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Kanos-Codex?label=FOLLOWERS&style=for-the-badge&color=1a1a1a&labelColor=000000" alt="Followers" />
+</p>
+
+<br clear="right" />
+
+---
+
 <div align="center">
-
-  <!-- Monochrome Profile Header Divider -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:2b2b2b&height=120&section=header" width="100%" />
-
-  <br />
-
-  <!-- GitHub Stats & Top Languages (Monochrome Theme) -->
-  <p align="center">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Kanos-Codex&show_icons=true&hide_title=true&bg_color=0d1117&text_color=e6edf3&icon_color=ffffff&border_color=30363d&hide_border=false" />
-    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kanos-Codex&layout=compact&hide_title=true&bg_color=0d1117&text_color=e6edf3&border_color=30363d&hide_border=false" />
-  </p>
-
-  <!-- Streak Stats (Monochrome Theme) -->
-  <p align="center">
-    <img src="https://streak-stats.demolab.com?user=Kanos-Codex&background=0D1117&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=E6EDF3&currStreakLabel=8B949E&sideLabels=8B949E&dates=8B949E" />
-  </p>
-
-  <!-- Contribution Activity Graph -->
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kanos-Codex&bg_color=0d1117&color=ffffff&line=8b949e&point=ffffff&area=true&area_color=2b2b2b&hide_border=false&custom_title=%20" width="95%" />
-  </p>
-
-  <!-- Monochrome Footer Divider -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2b2b,100:000000&height=100&section=footer" width="100%" />
-
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=Kanos-Codex&show_icons=true&bg_color=000000&title_color=ffffff&text_color=d0d7de&icon_color=ffffff&border_color=2b2b2b" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kanos-Codex&layout=compact&bg_color=000000&title_color=ffffff&text_color=d0d7de&border_color=2b2b2b" />
 </div>
+
+<br />
+
+<p align="center">
+  <sub><i>// monochrome mindset — kanos-codex</i></sub>
+</p>
