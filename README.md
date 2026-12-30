@@ -64,4 +64,8 @@ focus:     code, ideas, craft
             .-     .:. -%%%%#+              :#-
 ```)
 </pre>
+<div align="center">
+  <img src="./kanos-codex-ascii.gif" width="760" alt="Kanos-Codex Live ASCII Art" />
+</div>
+
 </div>
