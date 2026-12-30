@@ -32,7 +32,7 @@ focus:     code, ideas, craft
   <sub><i>// monochrome mindset — kanos-codex</i></sub>
 </p>
 <pre>
-(
+
                              *@@@@@@@@@@@@@@@-
                             =@@@@@@@@@@@@@@@@@=
                            =@@@@@@@@@@@@@@@@@@%=
@@ -62,7 +62,7 @@ focus:     code, ideas, craft
                      .#@@@@@@@*-:.
              :      .-*@@@@@@@.  ..          -
             .-     .:. -%%%%#+              :#-
-```)
+
 </pre>
 <div align="center">
   <img src="./kanos-codex-ascii.gif" width="760" alt="Kanos-Codex Live ASCII Art" />
