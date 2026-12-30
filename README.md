@@ -32,7 +32,7 @@ focus:     code, ideas, craft
   <sub><i>// monochrome mindset — kanos-codex</i></sub>
 </p>
 <pre>
-(```text
+(
                              *@@@@@@@@@@@@@@@-
                             =@@@@@@@@@@@@@@@@@=
                            =@@@@@@@@@@@@@@@@@@%=
